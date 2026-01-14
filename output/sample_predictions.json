@@ -1,0 +1,22 @@
+[
+    {
+        "requirement": "The system shall allow users to reset passwords",
+        "category": "Functional"
+    },
+    {
+        "requirement": "The application must load within 3 seconds",
+        "category": "Performance"
+    },
+    {
+        "requirement": "User passwords must be encrypted",
+        "category": "Security"
+    },
+    {
+        "requirement": "The interface should be easy to use",
+        "category": "Usability"
+    },
+    {
+        "requirement": "The system must comply with GDPR",
+        "category": "Constraint"
+    }
+]

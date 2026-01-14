@@ -1,0 +1,101 @@
+Text,Label
+The system shall allow users to create an account,Functional
+The system shall allow users to log in using email and password,Functional
+The system shall allow users to reset their password via email,Functional
+The system shall allow users to update their profile details,Functional
+The system shall allow users to delete their account,Functional
+The system shall generate monthly reports for administrators,Functional
+The system shall send email notifications to users,Functional
+The system shall allow administrators to manage user roles,Functional
+The system shall allow users to upload documents,Functional
+The system shall allow users to download reports,Functional
+The system shall allow users to search records,Functional
+The system shall allow users to filter search results,Functional
+The system shall allow users to export data as CSV,Functional
+The system shall allow administrators to approve user requests,Functional
+The system shall allow users to submit feedback,Functional
+The system shall display user dashboards,Functional
+The system shall allow users to view transaction history,Functional
+The system shall allow users to update their passwords,Functional
+The system shall allow users to deactivate notifications,Functional
+The system shall allow users to view system alerts,Functional
+The application must respond within 2 seconds,Performance
+The system must load pages within 3 seconds,Performance
+The system shall handle up to 10000 concurrent users,Performance
+The system must process transactions within 1 second,Performance
+The system shall ensure fast response times during peak hours,Performance
+The application must generate reports within 5 seconds,Performance
+The system must optimize database queries for speed,Performance
+The system shall maintain performance under high load,Performance
+The application must support quick login processing,Performance
+The system shall minimize latency for user requests,Performance
+The system must ensure smooth navigation without delays,Performance
+The system shall respond quickly to search queries,Performance
+The application must handle bulk uploads efficiently,Performance
+The system shall maintain acceptable response time,Performance
+The system must process data in real time,Performance
+The system shall scale to handle increased traffic,Performance
+The system shall complete backups within allocated time,Performance
+The system must not freeze during heavy usage,Performance
+The system shall optimize resource usage,Performance
+The application must remain responsive at all times,Performance
+User passwords must be encrypted,Security
+The system must authenticate users before access,Security
+The system shall authorize users based on roles,Security
+The system must prevent unauthorized access,Security
+The system shall use secure communication protocols,Security
+The system must log all security related events,Security
+The system shall enforce strong password policies,Security
+The system must support multi factor authentication,Security
+The system shall restrict access to sensitive data,Security
+The system must protect data from breaches,Security
+The system shall ensure secure session management,Security
+The system must validate user input to prevent attacks,Security
+The system shall protect against SQL injection,Security
+The system must encrypt data at rest,Security
+The system shall encrypt data in transit,Security
+The system must automatically log users out after inactivity,Security
+The system shall comply with security best practices,Security
+The system must detect suspicious login attempts,Security
+The system shall limit failed login attempts,Security
+The system must securely store user credentials,Security
+The user interface should be easy to navigate,Usability
+The system shall provide a user friendly interface,Usability
+The application should be intuitive for first time users,Usability
+The system shall display clear error messages,Usability
+The application should support simple navigation,Usability
+The system shall provide tooltips for user guidance,Usability
+The interface should be visually appealing,Usability
+The system shall ensure consistent layout across pages,Usability
+The application should be accessible to all users,Usability
+The system shall support responsive design,Usability
+The system should minimize user effort,Usability
+The application shall provide clear instructions,Usability
+The system shall support keyboard navigation,Usability
+The system shall improve user experience,Usability
+The application should be easy to learn,Usability
+The system shall reduce user errors,Usability
+The system shall provide confirmation messages,Usability
+The application should have readable fonts,Usability
+The system shall support dark mode,Usability
+The application should be simple to use,Usability
+The system must comply with GDPR regulations,Constraint
+The system must follow company security policies,Constraint
+The application must run on Windows and Linux,Constraint
+The system must integrate with existing databases,Constraint
+The system must use Python as the programming language,Constraint
+The application must adhere to ISO standards,Constraint
+The system must support legacy systems,Constraint
+The system must operate within legal regulations,Constraint
+The system must follow organizational guidelines,Constraint
+The application must be deployed on cloud infrastructure,Constraint
+The system must use approved third party services,Constraint
+The system must comply with data protection laws,Constraint
+The system must meet contractual obligations,Constraint
+The system must operate within budget limitations,Constraint
+The system must follow architectural constraints,Constraint
+The application must support existing APIs,Constraint
+The system must be compatible with current hardware,Constraint
+The system must comply with audit requirements,Constraint
+The system must follow regulatory standards,Constraint
+The system must align with business rules,Constraint
